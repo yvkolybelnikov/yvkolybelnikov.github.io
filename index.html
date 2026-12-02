@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тортики &amp; Тістечка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="header__title">Тортики <span class="header__amp">&amp;</span> Тістечка</h1>
+    </header>
+
+    <main class="main">
+      <!-- Фільтр за видами виробів без JS (radio + label + CSS ~ селектор) -->
+      <input class="filter-radio" type="radio" name="category" id="cat-all" checked>
+      <input class="filter-radio" type="radio" name="category" id="cat-pyrig">
+      <input class="filter-radio" type="radio" name="category" id="cat-rulet">
+      <input class="filter-radio" type="radio" name="category" id="cat-syrnyky">
+      <input class="filter-radio" type="radio" name="category" id="cat-tistechko">
+      <input class="filter-radio" type="radio" name="category" id="cat-tort">
+
+      <aside class="filters" aria-label="Фільтри">
+        <div class="calorie-filter">
+          <p class="calorie-filter__title">Калорії у порції</p>
+          <div class="calorie-filter__track" aria-hidden="true">
+            <span class="calorie-filter__range"></span>
+            <span class="calorie-filter__thumb calorie-filter__thumb--min"></span>
+            <span class="calorie-filter__thumb calorie-filter__thumb--max"></span>
+          </div>
+          <p class="calorie-filter__value">Від 0 до 400 кКал</p>
+        </div>
+
+        <div class="filter-buttons">
+          <label class="filter-btn filter-btn--pyrig" for="cat-pyrig">Пиріг</label>
+          <label class="filter-btn filter-btn--rulet" for="cat-rulet">Рулет</label>
+          <label class="filter-btn filter-btn--syrnyky" for="cat-syrnyky">Сирники</label>
+          <label class="filter-btn filter-btn--tistechko" for="cat-tistechko">Тістечко</label>
+          <label class="filter-btn filter-btn--tort" for="cat-tort">Торт</label>
+          <label class="filter-btn filter-btn--reset" for="cat-all">Скинути фільтр</label>
+        </div>
+      </aside>
+
+      <section class="gallery" aria-label="Галерея рецептів">
+        <article class="card" data-category="tort">
+          <div class="card__top">
+            <img class="card__image" src="images/smetankovyi.jpg" alt="Торт Сметанковий">
+            <h2 class="card__title">
+              <span class="card__type">Торт:</span>
+              <strong class="card__name">Сметанковий</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 265 кКал</p>
+        </article>
+
+        <article class="card" data-category="tistechko">
+          <div class="card__top">
+            <img class="card__image" src="images/mafin.jpg" alt="Тістечко Мафін">
+            <h2 class="card__title">
+              <span class="card__type">Тістечко:</span>
+              <strong class="card__name">Мафін</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 305 кКал</p>
+        </article>
+
+        <article class="card" data-category="syrnyky">
+          <div class="card__top">
+            <img class="card__image" src="images/try-yagody.jpg" alt="Сирники Три ягоди">
+            <h2 class="card__title">
+              <span class="card__type">Сирники:</span>
+              <strong class="card__name">Три ягоди</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 450 кКал</p>
+        </article>
+
+        <article class="card" data-category="tort">
+          <div class="card__top">
+            <img class="card__image" src="images/smachnyi.jpg" alt="Торт Смачний">
+            <h2 class="card__title">
+              <span class="card__type">Торт:</span>
+              <strong class="card__name">Смачний</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 523 кКал</p>
+        </article>
+
+        <article class="card" data-category="rulet">
+          <div class="card__top">
+            <img class="card__image" src="images/svyatkovyi.jpg" alt="Рулет Святковий">
+            <h2 class="card__title">
+              <span class="card__type">Рулет:</span>
+              <strong class="card__name">Святковий</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 380 кКал</p>
+        </article>
+
+        <article class="card" data-category="pyrig">
+          <div class="card__top">
+            <img class="card__image" src="images/svyato-u-babusi.jpg" alt="Пиріг Свято у бабусі">
+            <h2 class="card__title">
+              <span class="card__type">Пиріг:</span>
+              <strong class="card__name">Свято у бабусі</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 298 кКал</p>
+        </article>
+
+        <article class="card" data-category="tort">
+          <div class="card__top">
+            <img class="card__image" src="images/vedmedyk.jpg" alt="Торт Ведмедик">
+            <h2 class="card__title">
+              <span class="card__type">Торт:</span>
+              <strong class="card__name">Ведмедик</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 600 кКал</p>
+        </article>
+
+        <article class="card" data-category="tistechko">
+          <div class="card__top">
+            <img class="card__image" src="images/zhyvi-kvity.jpg" alt="Тістечко Живі квіти">
+            <h2 class="card__title">
+              <span class="card__type">Тістечко:</span>
+              <strong class="card__name">Живі квіти</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 438 кКал</p>
+        </article>
+
+        <article class="card" data-category="tistechko">
+          <div class="card__top">
+            <img class="card__image" src="images/lymonne-z-makom.jpg" alt="Тістечко Лимонне з маком">
+            <h2 class="card__title">
+              <span class="card__type">Тістечко:</span>
+              <strong class="card__name">Лимонне з маком</strong>
+            </h2>
+          </div>
+          <p class="card__calories">Калорії у порції 348 кКал</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__contacts">
+        <span class="footer__label">Контакти:</span>
+        <a class="footer__email" href="mailto:tortik@smakota.ua">
+          <span class="footer__mail-icon" aria-hidden="true">&#9993;</span>tortik@smakota.ua
+        </a>
+      </div>
+      <div class="footer__copy">&copy; 2019 Smakota</div>
+    </footer>
+  </div>
+</body>
+</html>
